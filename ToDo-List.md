@@ -75,3 +75,6 @@
 > feat: 实现活动报名功能  
 > test: 添加活动评论接口单元测试  
 > chore: 配置 GitHub Actions 自动化测试  
+
+
+_**Written by Github Copilot😀**_
